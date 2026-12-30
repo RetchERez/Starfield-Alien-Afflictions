@@ -6,6 +6,8 @@ Selected alien attacks can cause fitting afflictions in Starfield
 
 **[Download v1.0](https://github.com/RetchERez/Starfield-Alien-Afflictions/releases/latest)** · [Nexus Mods page](https://www.nexusmods.com/starfield/mods/17071) · [Legal notice](LEGAL.md)
 
+![Alien Afflictions](images/screenshot-1.jpg)
+
 You need your own copy of Starfield. The game is not included.
 
 ---
